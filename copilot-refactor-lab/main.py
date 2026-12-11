@@ -1,14 +1,8 @@
-# a bubble sort function that sorts a list of numbers in ascending order
-# Refactored bubble_sort function.
+#a basic bubble sort function
+#a basic bubble sort function
+# Refactored bubble sort function.
 def bubble_sort(arr):
-    """Sort a list of numbers in ascending order, modifying it in place.
-
-    Args:
-        arr: The list of numbers to sort.
-
-    Returns:
-        The same list, sorted in ascending order.
-    """
+    """Sort a list in ascending order in place and return it."""
     n = len(arr)
     # Traverse through all array elements
     for i in range(n):
@@ -22,15 +16,7 @@ def bubble_sort(arr):
         if not swapped:
             break
     return arr
-
-
 def sum_of_squares(numbers):
-    """Return the sum of the squares of the given numbers.
-
-    Args:
-        numbers: An iterable of numbers.
-
-    Returns:
-        The sum of each number multiplied by itself.
-    """
-    return sum(x**2 for x in numbers)
+    """Return the sum of the squares of the values in ``numbers``."""
+    # Simplified implementation.
+    return sum(x * x for x in numbers)
